@@ -4,7 +4,7 @@
 1. Support for UGC items that contain images or other media items.
 1. Massive scaling of UGC items via Item Buckets.
 1. Immediate/synchronous availability of UGC item upon add. A UGC item added within an HTTP request should be available for display within the response to the same HTTP request.
-1. Adding a UGC item must not result in the clearing of the HTML cache in order to display it. (This does preclude HTML caching of the UGC content, at least with current HTML cache capabilities.)
+1. Adding a UGC item must not result in the clearing of the HTML cache. (This does preclude HTML caching of the UGC content, at least with current HTML cache capabilities.)
 1. Allows application of hierarchy or other relationships between UGC items (e.g. threaded conversations).
 1. Allows application of workflow to UGC items, utilizing existing Sitecore workflow functionality.
 1. Allows a user to see created UGC content on a site, even if it has not been approved yet in workflow (e.g. "pending approval")
