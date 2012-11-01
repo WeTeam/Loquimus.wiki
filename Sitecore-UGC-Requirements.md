@@ -1,5 +1,5 @@
 1. Provides an API for adding, editing, fetching, and deleting UGC items associated with a given content item (e.g. a page in the content tree).
-1. Provides API for aggregating values across associated UGC items include count, sum, and average values. (e.g. counting "likes" or average product rating)
+1. Provides API for aggregating values across associated UGC items including count, sum, and average values. (e.g. counting "likes" or average product rating)
 1. Allows association of UGC items of various types (templates), and fetching by UGC type.
 1. Support for UGC items that contain images or other media items.
 1. Massive scaling of UGC items via Item Buckets.
