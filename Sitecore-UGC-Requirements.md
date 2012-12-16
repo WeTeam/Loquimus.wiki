@@ -10,3 +10,4 @@
 1. Allows a user to see created UGC content on a site, even if it has not been approved yet in workflow (e.g. "pending approval")
 1. Allows creation and editing of UGC items by extranet users (including those logged in through Social Connected), as well as by anonymous users (validated via cookie).
 1. Deployable in both single-server and staged Sitecore environments.
+1. Provide multiple options for submitting UCG back to authoring server (if that's the model we're using) including WCF service, web service, file drop & poll and submission to shared database & poll. Keep in mind many organisations have very different and strict security policies that need to be considered.
